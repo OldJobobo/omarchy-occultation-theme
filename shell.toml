@@ -1,0 +1,155 @@
+# Occultation · the viewing chamber
+# An off-centre line of light joins the two halves of each frame.
+
+[bar]
+background = "#160a17"
+background-alpha = 0.96
+text = "#fff7de"
+active = "#ffda86"
+scale-with-font = true
+size-horizontal = 28
+size-vertical = 30
+
+[hyprland]
+active-border = "#ff783b #ff783b #ecb355 #fff7de #ffda86 #ff783b #ff783b #fc6f79 82deg"
+active-border-foreground = "#ff783b #ecb355 #fff7de #ffda86 #ff783b 0deg"
+
+[controls]
+normal-color = "#eed9be"
+normal-fill-alpha = 0.045
+normal-border = "#c9a795"
+normal-border-width = 1
+normal-border-alpha = 0.38
+hover-cursor-color = "#ffda86"
+hover-cursor-fill-alpha = 0.12
+hover-cursor-border = "#ecb355"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.68
+focus-color = "#ff783b"
+focus-fill-alpha = 0.15
+focus-border = "#ff783b #ecb355 #fff7de #ffda86 #ff783b 0deg"
+focus-border-width = 1
+focus-border-alpha = 0.94
+selected-color = "#ecb355"
+selected-fill-alpha = 0.21
+selected-border = "#ffda86"
+selected-border-width = 1
+selected-border-alpha = 0.65
+pressed-color = "#ff783b"
+pressed-fill-alpha = 0.28
+selection-color = "#db86ae"
+selection-fill-alpha = 0.30
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+control-gap = 8
+control-padding-x = 12
+control-padding-y = 6
+input-padding-y = 8
+control-height = 30
+popup-row-height = 32
+row-gap = 7
+row-padding-x = 14
+label-gap = 5
+panel-gap = 16
+panel-padding = 20
+popup-padding = 16
+
+[font]
+base-size = 12
+heading = 16
+title = 14
+display = 24
+
+[popups]
+background = "#301527"
+background-alpha = 0.98
+text = "#eed9be"
+border = "hyprland.active-border"
+border-width = 2
+border-alpha = 0.92
+
+[tooltip]
+background = "#160a17"
+background-alpha = 0.98
+text = "#f9e9ca"
+border = "#ecb355"
+border-width = 1
+border-alpha = 0.86
+
+[notifications]
+background = "#301527"
+background-alpha = 0.98
+text = "#f9e9ca"
+border = "hyprland.active-border"
+border-width = 2
+border-alpha = 0.94
+countdown = "#ffda86"
+
+# A narrow underline repeats the horizontal break in the masks.
+[launcher]
+background = "#200e1d"
+background-alpha = 0.98
+text = "#dcbfa7"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+scrim = "#160a17"
+scrim-alpha = 0.52
+selected-background = "#54223c"
+selected-background-alpha = 1.0
+selected-text = "#fff7de"
+selected-border = "hyprland.active-border-foreground"
+selected-border-alpha = 0.95
+selected-border-width = "0 0 1 0"
+
+[menu]
+background = "#200e1d"
+background-alpha = 0.98
+text = "#dcbfa7"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+scrim = "#160a17"
+scrim-alpha = 0.52
+selected-background = "#54223c"
+selected-background-alpha = 1.0
+selected-text = "#fff7de"
+selected-border = "hyprland.active-border-foreground"
+selected-border-alpha = 0.95
+selected-border-width = "0 0 1 0"
+
+[polkit]
+background = "#200e1d"
+background-alpha = 0.99
+text = "#eed9be"
+text-error = "#ff9986"
+border = "hyprland.active-border"
+border-error = "#fc6f79"
+border-alpha = 0.98
+border-width = 2
+scrim = "#0d0610"
+scrim-alpha = 0.68
+accent = "#ff783b"
+
+[lock]
+background = "#160a17"
+background-alpha = 0.96
+text = "#fff7de"
+placeholder = "#c9a795"
+text-error = "#ff9986"
+border = "#cb9066"
+border-active = "hyprland.active-border"
+border-error = "#fc6f79"
+border-width = 2
+border-alpha = 0.98
+selection = "#ff783b"
+selection-alpha = 0.32
+
+[image-picker]
+text = "#fff7de"
+selected-border = "#ff783b"
+selected-border-alpha = 1.0
+unselected-border = "#c9a795"
+unselected-border-alpha = 0.45

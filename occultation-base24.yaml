@@ -1,0 +1,36 @@
+system: "base24"
+name: "Occultation"
+slug: "occultation"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- exposure scale from emulsion to sunlight ---
+  base00: "#200E1D" # Plum Emulsion - default background
+  base01: "#301527" # Red Lacquer   - lighter background
+  base02: "#54223C" # Wine Filter   - selection background
+  base03: "#845464" # Ash Rose      - comments / muted text
+  base04: "#C9A795" # Fired Salt    - dark foreground
+  base05: "#EED9BE" # Mask Lining   - default foreground
+  base06: "#F9E9CA" # Pleated Ivory - light foreground
+  base07: "#FFF7DE" # Open Sun      - brightest foreground
+
+  # --- pigments, filters and instrument lamps ---
+  base08: "#FC6F79" # Carmine Lamp  - red / error
+  base09: "#FF783B" # Solar Orange  - orange / accent
+  base0A: "#ECB355" # Beaten Gold   - yellow / warning
+  base0B: "#A5BC7C" # Olive Glass   - green / success
+  base0C: "#62BCB6" # Salt Sky      - cyan / information
+  base0D: "#9B9AE0" # Violet Glass  - blue / functions
+  base0E: "#DB86AE" # Faded Madder  - magenta / keywords
+  base0F: "#CB9066" # Cast Bronze   - brown / special
+
+  # --- base24 extension ---
+  base10: "#160A17" # Darkroom      - darker background
+  base11: "#0D0610" # Closed Iris   - darkest background
+  base12: "#FF9986" # Coral Flare   - bright red
+  base13: "#FFDA86" # Gold Leaf     - bright yellow
+  base14: "#C8DC98" # Citrine       - bright green
+  base15: "#94E1D4" # Green Trace   - bright cyan
+  base16: "#C0C0FC" # Afterimage    - bright blue
+  base17: "#FFAAD2" # Rose Halo     - bright magenta

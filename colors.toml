@@ -1,0 +1,68 @@
+# Occultation · OldJobobo
+# The dark side of the mirror, with one exposed line.
+mode = "dark"
+
+accent = "#ff783b"
+active_border_color = "#ff783b"
+active_tab_background = "#54223c"
+cursor = "#fff7de"
+selection = "#54223c"
+selection_background = "#54223c"
+selection_foreground = "#fff7de"
+muted = "#845464"
+
+background = "#200e1d"            # base00 · Plum Emulsion
+bg = "#200e1d"
+lighter_background = "#301527"    # base01 · Red Lacquer
+lighter_bg = "#301527"
+dark_background = "#160a17"       # base10 · Darkroom
+dark_bg = "#160a17"
+darker_background = "#0d0610"     # base11 · Closed Iris
+darker_bg = "#0d0610"
+
+dark_foreground = "#c9a795"       # base04 · Fired Salt
+dark_fg = "#c9a795"
+foreground = "#eed9be"            # base05 · Mask Lining
+fg = "#eed9be"
+light_foreground = "#f9e9ca"      # base06 · Pleated Ivory
+light_fg = "#f9e9ca"
+bright_foreground = "#fff7de"     # base07 · Open Sun
+bright_fg = "#fff7de"
+
+red = "#fc6f79"                   # base08 · Carmine Lamp
+orange = "#ff783b"                # base09 · Solar Orange
+yellow = "#ecb355"                # base0A · Beaten Gold
+green = "#a5bc7c"                 # base0B · Olive Glass
+cyan = "#62bcb6"                  # base0C · Salt Sky
+blue = "#9b9ae0"                  # base0D · Violet Glass
+magenta = "#db86ae"               # base0E · Faded Madder
+brown = "#cb9066"                 # base0F · Cast Bronze
+
+bright_red = "#ff9986"            # base12 · Coral Flare
+bright_yellow = "#ffda86"         # base13 · Gold Leaf
+bright_green = "#c8dc98"          # base14 · Citrine
+bright_cyan = "#94e1d4"           # base15 · Green Trace
+bright_blue = "#c0c0fc"           # base16 · Afterimage
+bright_magenta = "#ffaad2"        # base17 · Rose Halo
+
+# Quattro also reads these stops when it builds its own Lua file.
+hyprland_active_border = "rgba(ff783bff) rgba(ff783bff) rgba(ecb355ff) rgba(fff7deff) rgba(ffda86ff) rgba(ff783bff) rgba(ff783bff) rgba(fc6f79ff) 82deg"
+hyprland_inactive_border = "rgba(845464cf)"
+
+# Terminal aliases
+color0 = "#200e1d"
+color1 = "#fc6f79"
+color2 = "#a5bc7c"
+color3 = "#ecb355"
+color4 = "#9b9ae0"
+color5 = "#db86ae"
+color6 = "#62bcb6"
+color7 = "#eed9be"
+color8 = "#845464"
+color9 = "#ff9986"
+color10 = "#c8dc98"
+color11 = "#ffda86"
+color12 = "#c0c0fc"
+color13 = "#ffaad2"
+color14 = "#94e1d4"
+color15 = "#fff7de"
